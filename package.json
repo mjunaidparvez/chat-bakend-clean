@@ -1,0 +1,17 @@
+{
+  "name": "chat-bakend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "ISC",
+  "description": "",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
